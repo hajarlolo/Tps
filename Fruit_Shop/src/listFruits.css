@@ -1,0 +1,27 @@
+.fruits {
+  margin: 24px 0 8px;
+  padding: 18px 20px;
+  width: min(340px, 95%);
+  background: #ede9fe;
+  border: 1px solid #c4b5fd;
+  border-radius: 12px;
+  box-shadow: 0 6px 14px rgba(91, 33, 182, 0.12);
+}
+
+.fruits h5 {
+  margin: 0 0 14px;
+  font-size: 24px;
+  color: #4c1d95;
+}
+
+.fruits ul {
+  margin: 0;
+  padding-left: 22px;
+}
+
+.fruits li {
+  margin: 6px 0;
+  font-size: 17px;
+  color: #312e81;
+}
+

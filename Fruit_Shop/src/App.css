@@ -1,0 +1,56 @@
+.container {
+  margin: 28px auto;
+  width: min(760px, 92%);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* center everything */
+  gap: 18px;
+
+}
+
+.topSection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+  width: 100%;
+}
+
+.topSection label {
+  font-size: 20px;
+  font-weight: 600;
+  color: #4c1d95;
+}
+
+.inputRow {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+.inputRow input {
+  width: min(320px, 90%);
+  padding: 8px 10px;
+  border: 1px solid #c4b5fd;
+  border-radius: 8px;
+}
+
+.inputRow button,
+.clearBtn {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.inputRow button {
+  background: #8b5cf6;
+}
+
+.clearBtn {
+  background: #ef4444;
+}
